@@ -1,0 +1,11 @@
+{
+  "defaultSystem": "ed1",
+  "systems": {
+    "ed1": {
+      "url": "https://your-sap-host.example:44300",
+      "client": "200",
+      "language": "zh",
+      "username": "YOUR_SAP_USER"
+    }
+  }
+}

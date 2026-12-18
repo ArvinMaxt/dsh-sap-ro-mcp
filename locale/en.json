@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "SAP read tools",
+    "description": "Adds 13 read-only SAP ADT tools: system info, object search, source and structure, table metadata, paged SELECT, batched IN queries, local JOIN/aggregation, and Excel export. Each user configures their own SAP account from this plugin's Configure page; passwords use the DSH credential store. Per-system allowedTools/deniedTools policies are supported."
+  }
+}

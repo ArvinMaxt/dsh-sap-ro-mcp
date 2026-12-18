@@ -1,0 +1,8 @@
+node_modules/
+.pnpm-store/
+.pnpm-cache/
+dist/
+config.json
+secrets.json
+*.log
+.policy-*/

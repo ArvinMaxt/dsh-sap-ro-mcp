@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "SAP读取工具",
+    "description": "添加 13 个只读 SAP ADT 工具：系统信息、对象搜索、源码与结构、表元数据、分页 SELECT、IN 自动拆批、本地 JOIN/聚合与 Excel 导出。每人在本插件的「配置」页填写自己的 SAP 账号，密码使用 DSH 凭据存储；支持按系统设置 allowedTools/deniedTools 访问策略。"
+  }
+}

@@ -1,0 +1,4 @@
+- insert:
+    - id: sap-ro-mcp
+      name: dsh-sap-ro-mcp
+      config: {}
